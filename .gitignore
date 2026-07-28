@@ -1,0 +1,18 @@
+# Generated diagnostic packages and raw artifacts
+PC-Diagnostic-*.zip
+WindowsDiagnosticCollector-*/
+*.dmp
+*.evtx
+*.etl
+*.nfo
+
+# PowerShell tooling output
+TestResults/
+*.trx
+*.coverage.xml
+
+# Editors and operating systems
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
